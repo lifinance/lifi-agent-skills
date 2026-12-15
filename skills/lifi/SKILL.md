@@ -30,7 +30,7 @@ LI.FI aggregates bridges, DEXs, intent solvers, and DeFi protocols behind one AP
 | **Earn** (yield data) | `https://earn.li.fi/v1` | Vault discovery, APY/TVL analytics, portfolio positions |
 | **Intents** (solver marketplace) | `https://order.li.fi` | Intent-based orders filled by a competitive solver network |
 
-For AI agents, LI.FI also offers an MCP server (`https://mcp.li.quest/mcp`) and a CLI (`@lifi/cli`). LI.FI recommends agents and backends use the REST API directly rather than the SDK.
+For AI agents, LI.FI also offers an MCP server (`https://mcp.li.fi`) and a CLI (`@lifi/cli`). LI.FI recommends agents and backends use the REST API directly rather than the SDK.
 
 ## Authentication & Rate Limits
 
@@ -333,6 +333,6 @@ const quote = await getQuote({
 7. **Amounts are strings** in smallest units (`human × 10^decimals`); `transactionRequest.value/gasLimit/gasPrice` are hex strings.
 8. **Handle `PARTIAL` completions** — offer a same-chain recovery swap when worthwhile.
 9. **Show ETA before cross-chain execution** — if the default quote is slow, compare it with `order=FASTEST` and let the user choose (see [Speed vs. Cost](#speed-vs-cost--let-the-user-choose)).
-10. **For agents:** consider the MCP server (`https://mcp.li.quest/mcp`) or `@lifi/cli` for token-efficient access; machine-readable docs at `https://docs.li.fi/llms.txt` and `https://docs.li.fi/openapi.yaml` (any docs page is fetchable as markdown by appending `.md`).
+10. **For agents:** consider the MCP server (`https://mcp.li.fi`) or `@lifi/cli` for token-efficient access; machine-readable docs at `https://docs.li.fi/llms.txt` and `https://docs.li.fi/openapi.yaml` (any docs page is fetchable as markdown by appending `.md`).
 
 See [references/REFERENCE.md](references/REFERENCE.md) for complete endpoint documentation, response schemas, the Earn and Intents API references, error codes, chain IDs, and token addresses.

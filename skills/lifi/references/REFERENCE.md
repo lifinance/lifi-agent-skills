@@ -1149,6 +1149,6 @@ Use for ETH, BNB, POL, AVAX, etc.:
 
 ## Agent Surfaces
 
-- **MCP Server:** `https://mcp.li.quest/mcp` (HTTP type; read-only — returns unsigned `transactionRequest`). Tools: `get-chains`, `get-token`, `get-quote`, `get-allowance`, `get-status`. Auth via `Authorization: Bearer <key>` or `X-LiFi-Api-Key`. GitHub: `lifinance/lifi-mcp`. (A separate Intents MCP server also exists.)
+- **MCP Server:** `https://mcp.li.fi` (HTTP type; read-only — returns unsigned `transactionRequest`). Tools: `get-chains`, `get-token`, `get-quote`, `get-allowance`, `get-status`. Auth via `Authorization: Bearer <key>` or `X-LiFi-Api-Key`. GitHub: `lifinance/lifi-mcp`. (A separate Intents MCP server also exists.)
 - **CLI:** `@lifi/cli` — compact, token-efficient output; `npx @lifi/cli chains`, `--json` flag. GitHub: `lifinance/lifi-cli`.
 - **Agent docs:** `https://docs.li.fi/agents/overview` (five-call recipe, decision tables, workflows, error playbooks, JSON schemas).
